@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070d1b"><title>Command Palette — Six Decisions</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="app">
+  <header class="topbar"><div class="brand"><span class="brand-dot"></span><span>MOTION / INTERFACE<small>COMMAND PALETTE STUDY</small></span></div><span class="top-note">SIX DECISIONS · SEARCH UI</span></header>
+  <section class="hero"><p class="eyebrow">COMMAND PALETTE · LEVEL UP</p><h1>Same results.<br><em>Six decisions.</em></h1><p>A searchable command palette rebuilt around six UX upgrades. Type a query, move with the keyboard, and open an action or page.</p></section>
+
+  <section class="palette-wrap">
+    <div class="palette-label"><span class="status-dot"></span> LIVE COMMAND PALETTE <span class="hint">⌘ K TO OPEN</span></div>
+    <div class="palette" id="palette" role="dialog" aria-label="Command palette" aria-modal="false">
+      <div class="search-row">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+        <input id="searchInput" type="text" placeholder="Search commands, pages, recent…" autocomplete="off" spellcheck="false" aria-label="Search commands">
+        <kbd class="esc-key">esc</kbd>
+      </div>
+      <div class="results" id="results" role="listbox" aria-label="Search results"></div>
+      <div class="palette-footer">
+        <div class="key-help"><span><kbd>↑</kbd><kbd>↓</kbd> Navigate</span><span><kbd>↵</kbd> Open</span><span><kbd>esc</kbd> Close</span></div>
+        <kbd>⌘K</kbd>
+      </div>
+    </div>
+    <div class="open-state" id="openState" aria-live="polite">Palette ready · press ⌘K or click the button below</div>
+    <button class="open-button" id="openButton">Open command palette <kbd>⌘ K</kbd></button>
+  </section>
+
+  <section class="decisions">
+    <div class="section-head"><div><p class="eyebrow">THE SIX UPGRADES</p><h2>Same results. <em>Better decisions.</em></h2></div><span>01 — 06</span></div>
+    <div class="decision-list">
+      <article><b>01</b><div><h3>Hierarchy <span>The input comes first.</span></h3><p>Input grows from 44px to 68px; query text is 26px and supporting details are 14px.</p></div><code>68 / 26 / 14 PX</code></article>
+      <article><b>02</b><div><h3>Grouping <span>Sort by what it does.</span></h3><p>Three headed groups: Actions, Pages and Recent. 24px icons and 52px rows.</p></div><code>3 GROUPS · 52 PX ROWS</code></article>
+      <article><b>03</b><div><h3>Match <span>Show why it matched.</span></h3><p>Typed letters are highlighted in every result, so each row explains its match.</p></div><code>QUERY HIGHLIGHT</code></article>
+      <article><b>04</b><div><h3>Focus <span>Enter needs a target.</span></h3><p>First row selected, radius 18px and lifted shadow: y 30px, blur 64px.</p></div><code>18 PX · Y30 · BLUR64</code></article>
+      <article><b>05</b><div><h3>Shortcuts <span>Teach the keys.</span></h3><p>⌘N on New invoice, ⌘I on Invite teammates, arrows to navigate, Enter to open and Esc to close.</p></div><code>⌘N · ⌘I · ESC</code></article>
+      <article><b>06</b><div><h3>Motion <span>Every key answers.</span></h3><p>Palette opens in 150ms, filters on every key and selection slides in 120ms; Enter shows an opening state.</p></div><code>150 MS · 120 MS</code></article>
+    </div>
+  </section>
+  <footer><span>INTERACTIVE COMMAND PALETTE</span><span>RECREATED FROM THE VIDEO · VANILLA HTML / CSS / JS</span></footer>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body></html>
